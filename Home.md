@@ -2,6 +2,11 @@ Welcome to the angular-hackathon-starter wiki!
 
 This starter provides your hackathon essentials so you can hack into your ideas faster.
 
+You can use this starter for:
+- Hackathon (of course!)
+- MVP
+- Project
+
 This starter will include:
 - [Angular Webpack Starter](https://github.com/antonybudianto/angular-webpack-starter) base
 - Preconfigured [AngularFire2](https://github.com/angular/angularfire2)
