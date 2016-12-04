@@ -15,3 +15,4 @@ This starter will include:
   - Sign-in and register using email and password, also social media accounts
   - Reset password
   - Include saving user additional info into Firebase Realtime Database after registering
+- Fully 100% unit-tested app
