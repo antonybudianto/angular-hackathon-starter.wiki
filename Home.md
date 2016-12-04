@@ -13,7 +13,7 @@ This starter will include:
 - Bootstrap 3 using [Bootswatch](https://bootswatch.com/) theme, and [Start Bootstrap](https://startbootstrap.com/) template
 - Authentication 
   - Sign-in and register using email and password, also social media accounts
-  - Reset password
+  - Email verification and Password reset
   - Include saving user additional info into Firebase Realtime Database after registering
 - Fully 100% unit-tested app
 
