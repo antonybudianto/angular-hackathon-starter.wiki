@@ -19,4 +19,4 @@ This starter will include:
   - Include saving user additional info into Firebase Realtime Database after registering
 - Fully 100% unit-tested app
 
-> You may also visit the base starter [wiki](https://github.com/antonybudianto/angular-webpack-starter/wiki) 
+> You may also visit the base starter [wiki](https://github.com/antonybudianto/angular-webpack-starter/wiki) for more details
