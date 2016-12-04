@@ -1,7 +1,8 @@
 Welcome to the angular-hackathon-starter wiki!
 
 This starter provides your hackathon essentials so you can hack into your ideas faster.
-You may also visit main [wiki](https://github.com/antonybudianto/angular-webpack-starter/wiki) for the base starter
+
+You may also visit the base starter [wiki](https://github.com/antonybudianto/angular-webpack-starter/wiki) 
 
 You can use this starter for:
 - Hackathon (of course!)
