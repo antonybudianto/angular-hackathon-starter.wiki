@@ -19,4 +19,4 @@ This starter will include:
 
 ___
 
-> You may also visit the base starter [wiki](https://github.com/antonybudianto/angular-webpack-starter/wiki) for more details
+> You may also visit the base starter [wiki](https://github.com/antonybudianto/angular-webpack-starter/wiki) for more details on the base starter
