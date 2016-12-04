@@ -1,8 +1,8 @@
 Welcome to the angular-hackathon-starter wiki!
 
-This starter provides your hackathon essentials so you can hack into your ideas faster.
+This starter provides your hackathon essentials so you can **hack into your ideas faster**.
 
-You may also visit the base starter [wiki](https://github.com/antonybudianto/angular-webpack-starter/wiki) 
+
 
 You can use this starter for:
 - Hackathon (of course!)
@@ -18,3 +18,5 @@ This starter will include:
   - Reset password
   - Include saving user additional info into Firebase Realtime Database after registering
 - Fully 100% unit-tested app
+
+> You may also visit the base starter [wiki](https://github.com/antonybudianto/angular-webpack-starter/wiki) 
