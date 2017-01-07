@@ -17,6 +17,11 @@ This starter will include:
   - Include saving user additional info into Firebase Realtime Database after registering
 - Fully 100% unit-tested app
 
+
+Optional package:
+- Need a server for your Firebase Apps?
+  https://github.com/antonybudianto/express-firebase
+
 ___
 
 > It's recommended to visit the base starter's [wiki](https://github.com/antonybudianto/angular-webpack-starter/wiki)
